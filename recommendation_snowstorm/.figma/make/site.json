@@ -1,0 +1,11 @@
+{
+  "title": "Experiment Human-AI Interaction",
+  "description": "Simulate complex train dispatching scenarios with AI-driven choices to analyze impacts and improve decision-making in realistic railway operations.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
